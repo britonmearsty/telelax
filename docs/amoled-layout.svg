@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+  <defs>
+    <linearGradient id="poster1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33345E"/><stop offset="1" stop-color="#101228"/>
+    </linearGradient>
+    <linearGradient id="poster2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A2A12"/><stop offset="1" stop-color="#1A0F08"/>
+    </linearGradient>
+    <linearGradient id="poster3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A4315"/><stop offset="1" stop-color="#1A1405"/>
+    </linearGradient>
+    <linearGradient id="poster4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173F3B"/><stop offset="1" stop-color="#071615"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF3B30"/><stop offset="1" stop-color="#7A1F1A"/>
+    </linearGradient>
+    <g id="bottomNav">
+      <rect x="0" y="0" width="220" height="58" fill="#050505"/>
+      <line x1="0" y1="0" x2="220" y2="0" stroke="#2A2A2A" stroke-width="0.5" stroke-opacity="0.35"/>
+      <circle cx="27" cy="29" r="7" fill="#FF3B30"/>
+      <circle cx="82" cy="29" r="7" fill="#A6A6A6"/>
+      <circle cx="137" cy="29" r="7" fill="#A6A6A6"/>
+      <circle cx="192" cy="29" r="7" fill="#A6A6A6"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="600" fill="#000000"/>
+  <text x="20" y="28" fill="#F5F5F5" font-family="sans-serif" font-size="14" font-weight="bold">TeleLax — AMOLED layout</text>
+  <text x="980" y="28" fill="#A6A6A6" font-family="sans-serif" font-size="10" text-anchor="end">#000000 bg · #0B0B0B surface · #FF3B30 accent</text>
+
+  <!-- HOME -->
+  <g transform="translate(20,50)">
+    <rect x="0" y="0" width="220" height="500" rx="22" fill="#000000" stroke="#2A2A2A"/>
+    <text x="16" y="32" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">TONIGHT</text>
+    <text x="16" y="56" fill="#F5F5F5" font-family="sans-serif" font-size="19" font-weight="bold">Your next watch</text>
+    <circle cx="194" cy="42" r="20" fill="#181818"/>
+    <text x="16" y="94" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">UP NEXT</text>
+    <rect x="16" y="104" width="188" height="124" rx="12" fill="#0B0B0B" stroke="#1A1A1A"/>
+    <rect x="26" y="116" width="50" height="84" rx="8" fill="url(#poster1)"/>
+    <text x="84" y="122" fill="#FF3B30" font-family="sans-serif" font-size="8">SEVERANCE</text>
+    <text x="84" y="142" fill="#F5F5F5" font-family="sans-serif" font-size="14" font-weight="bold">Woe's Hollow</text>
+    <text x="84" y="158" fill="#A6A6A6" font-family="sans-serif" font-size="9">S02E04 · 52 min</text>
+    <rect x="84" y="172" width="100" height="4" rx="2" fill="#181818"/>
+    <rect x="84" y="172" width="62" height="4" rx="2" fill="#FF3B30"/>
+    <rect x="84" y="188" width="68" height="24" rx="12" fill="#FF3B30"/>
+    <text x="118" y="204" fill="#000000" font-family="sans-serif" font-size="8" text-anchor="middle">Mark watched</text>
+    <rect x="156" y="188" width="36" height="24" rx="12" fill="none" stroke="#2A2A2A"/>
+    <text x="174" y="204" fill="#A6A6A6" font-family="sans-serif" font-size="7" text-anchor="middle">+ List</text>
+    <text x="16" y="250" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">TRENDING THIS WEEK</text>
+    <rect x="16" y="260" width="90" height="124" rx="10" fill="url(#poster2)"/>
+    <text x="92" y="272" fill="#FF3B30" font-family="sans-serif" font-size="8">8.9</text>
+    <text x="24" y="370" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">The Bear</text>
+    <rect x="114" y="260" width="90" height="124" rx="10" fill="url(#poster3)"/>
+    <text x="190" y="272" fill="#FF3B30" font-family="sans-serif" font-size="8">8.7</text>
+    <text x="122" y="370" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">Dune: Part Two</text>
+    <text x="16" y="406" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">FRIENDS ACTIVITY</text>
+    <circle cx="27" cy="423" r="12" fill="#181818"/>
+    <text x="46" y="421" fill="#F5F5F5" font-family="sans-serif" font-size="9">Maya watched Past Lives</text>
+    <text x="46" y="433" fill="#A6A6A6" font-family="sans-serif" font-size="8">12 min ago</text>
+    <circle cx="27" cy="446" r="12" fill="#181818"/>
+    <text x="46" y="449" fill="#F5F5F5" font-family="sans-serif" font-size="9">Jonas rated Shōgun 9/10</text>
+    <use href="#bottomNav" x="0" y="442"/>
+  </g>
+
+  <!-- DISCOVER -->
+  <g transform="translate(270,50)">
+    <rect x="0" y="0" width="220" height="500" rx="22" fill="#000000" stroke="#2A2A2A"/>
+    <text x="16" y="56" fill="#F5F5F5" font-family="sans-serif" font-size="19" font-weight="bold">Discover</text>
+    <rect x="16" y="72" width="188" height="36" rx="12" fill="#0B0B0B" stroke="#2A2A2A"/>
+    <circle cx="32" cy="90" r="5" fill="none" stroke="#A6A6A6"/>
+    <text x="44" y="94" fill="#A6A6A6" font-family="sans-serif" font-size="9">Search movies, shows, people</text>
+    <rect x="16" y="120" width="56" height="24" rx="12" fill="#2A1010" stroke="#FF3B30"/>
+    <text x="44" y="136" fill="#FF3B30" font-family="sans-serif" font-size="8" text-anchor="middle">Movies</text>
+    <rect x="78" y="120" width="56" height="24" rx="12" fill="#0B0B0B" stroke="#2A2A2A"/>
+    <text x="106" y="136" fill="#A6A6A6" font-family="sans-serif" font-size="8" text-anchor="middle">Shows</text>
+    <rect x="140" y="120" width="56" height="24" rx="12" fill="#0B0B0B" stroke="#2A2A2A"/>
+    <text x="168" y="136" fill="#A6A6A6" font-family="sans-serif" font-size="8" text-anchor="middle">People</text>
+    <text x="16" y="172" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">TRENDING NOW</text>
+    <rect x="16" y="184" width="90" height="124" rx="10" fill="url(#poster4)"/>
+    <text x="92" y="196" fill="#FF3B30" font-family="sans-serif" font-size="8">8.8</text>
+    <text x="24" y="294" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">Shōgun</text>
+    <rect x="114" y="184" width="90" height="124" rx="10" fill="url(#poster1)"/>
+    <text x="190" y="196" fill="#FF3B30" font-family="sans-serif" font-size="8">9.1</text>
+    <text x="122" y="294" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">Severance</text>
+    <rect x="16" y="316" width="90" height="124" rx="10" fill="url(#poster2)"/>
+    <text x="92" y="328" fill="#FF3B30" font-family="sans-serif" font-size="8">8.4</text>
+    <text x="24" y="426" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">Fallout</text>
+    <rect x="114" y="316" width="90" height="124" rx="10" fill="url(#poster3)"/>
+    <text x="190" y="328" fill="#FF3B30" font-family="sans-serif" font-size="8">8.2</text>
+    <text x="122" y="426" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">Past Lives</text>
+    <use href="#bottomNav" x="0" y="442"/>
+  </g>
+
+  <!-- WATCHLIST -->
+  <g transform="translate(520,50)">
+    <rect x="0" y="0" width="220" height="500" rx="22" fill="#000000" stroke="#2A2A2A"/>
+    <text x="16" y="56" fill="#F5F5F5" font-family="sans-serif" font-size="19" font-weight="bold">Library</text>
+    <rect x="16" y="72" width="72" height="24" rx="12" fill="#2A1010" stroke="#FF3B30"/>
+    <text x="52" y="88" fill="#FF3B30" font-family="sans-serif" font-size="8" text-anchor="middle">Watchlist</text>
+    <rect x="94" y="72" width="60" height="24" rx="12" fill="#0B0B0B" stroke="#2A2A2A"/>
+    <text x="124" y="88" fill="#A6A6A6" font-family="sans-serif" font-size="8" text-anchor="middle">Watched</text>
+    <rect x="160" y="72" width="44" height="24" rx="12" fill="#0B0B0B" stroke="#2A2A2A"/>
+    <text x="182" y="88" fill="#A6A6A6" font-family="sans-serif" font-size="8" text-anchor="middle">Ratings</text>
+    <rect x="16" y="110" width="188" height="68" rx="12" fill="#0B0B0B"/>
+    <rect x="26" y="120" width="42" height="48" rx="6" fill="url(#poster1)"/>
+    <text x="78" y="132" fill="#F5F5F5" font-family="sans-serif" font-size="11" font-weight="bold">True Detective</text>
+    <text x="78" y="146" fill="#A6A6A6" font-family="sans-serif" font-size="8">2014 · TV · 8.9</text>
+    <text x="78" y="162" fill="#FF3B30" font-family="sans-serif" font-size="8">★ 8.9</text>
+    <circle cx="190" cy="144" r="8" fill="none" stroke="#FF3B30"/>
+    <rect x="16" y="188" width="188" height="68" rx="12" fill="#0B0B0B"/>
+    <rect x="26" y="198" width="42" height="48" rx="6" fill="url(#poster2)"/>
+    <text x="78" y="210" fill="#F5F5F5" font-family="sans-serif" font-size="11" font-weight="bold">Oppenheimer</text>
+    <text x="78" y="224" fill="#A6A6A6" font-family="sans-serif" font-size="8">2023 · Movie · 8.6</text>
+    <text x="78" y="240" fill="#FF3B30" font-family="sans-serif" font-size="8">★ 8.6</text>
+    <circle cx="190" cy="222" r="8" fill="none" stroke="#FF3B30"/>
+    <rect x="16" y="266" width="188" height="68" rx="12" fill="#0B0B0B"/>
+    <rect x="26" y="276" width="42" height="48" rx="6" fill="url(#poster4)"/>
+    <text x="78" y="288" fill="#F5F5F5" font-family="sans-serif" font-size="11" font-weight="bold">The Last of Us</text>
+    <text x="78" y="302" fill="#A6A6A6" font-family="sans-serif" font-size="8">2023 · TV · 8.7</text>
+    <text x="78" y="318" fill="#FF3B30" font-family="sans-serif" font-size="8">★ 8.7</text>
+    <circle cx="190" cy="300" r="8" fill="none" stroke="#FF3B30"/>
+    <rect x="16" y="344" width="188" height="68" rx="12" fill="#0B0B0B"/>
+    <rect x="26" y="354" width="42" height="48" rx="6" fill="url(#poster3)"/>
+    <text x="78" y="366" fill="#F5F5F5" font-family="sans-serif" font-size="11" font-weight="bold">Poor Things</text>
+    <text x="78" y="380" fill="#A6A6A6" font-family="sans-serif" font-size="8">2023 · Movie · 8.0</text>
+    <text x="78" y="396" fill="#FF3B30" font-family="sans-serif" font-size="8">★ 8.0</text>
+    <circle cx="190" cy="378" r="8" fill="none" stroke="#FF3B30"/>
+    <use href="#bottomNav" x="0" y="442"/>
+  </g>
+
+  <!-- PROFILE -->
+  <g transform="translate(770,50)">
+    <rect x="0" y="0" width="220" height="500" rx="22" fill="#000000" stroke="#2A2A2A"/>
+    <circle cx="44" cy="58" r="24" fill="url(#avatar)"/>
+    <text x="44" y="63" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">AM</text>
+    <text x="80" y="54" fill="#F5F5F5" font-family="sans-serif" font-size="14" font-weight="bold">Alex Morgan</text>
+    <text x="80" y="70" fill="#A6A6A6" font-family="sans-serif" font-size="9">@alexm</text>
+    <text x="16" y="108" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">YOUR YEAR</text>
+    <rect x="16" y="118" width="90" height="56" rx="12" fill="#0B0B0B"/>
+    <text x="28" y="146" fill="#FF3B30" font-family="sans-serif" font-size="18" font-weight="bold">312</text>
+    <text x="28" y="162" fill="#A6A6A6" font-family="sans-serif" font-size="8">Movies</text>
+    <rect x="114" y="118" width="90" height="56" rx="12" fill="#0B0B0B"/>
+    <text x="126" y="146" fill="#FF3B30" font-family="sans-serif" font-size="18" font-weight="bold">87</text>
+    <text x="126" y="162" fill="#A6A6A6" font-family="sans-serif" font-size="8">Shows</text>
+    <rect x="16" y="182" width="90" height="56" rx="12" fill="#0B0B0B"/>
+    <text x="28" y="210" fill="#FF3B30" font-family="sans-serif" font-size="18" font-weight="bold">1,204</text>
+    <text x="28" y="226" fill="#A6A6A6" font-family="sans-serif" font-size="8">Episodes</text>
+    <rect x="114" y="182" width="90" height="56" rx="12" fill="#0B0B0B"/>
+    <text x="126" y="210" fill="#FF3B30" font-family="sans-serif" font-size="18" font-weight="bold">386 h</text>
+    <text x="126" y="226" fill="#A6A6A6" font-family="sans-serif" font-size="8">Watched</text>
+    <text x="16" y="258" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">STREAK</text>
+    <rect x="16" y="268" width="188" height="44" rx="12" fill="#0B0B0B"/>
+    <text x="28" y="296" fill="#FF3B30" font-family="sans-serif" font-size="16" font-weight="bold">12 days</text>
+    <text x="192" y="295" fill="#A6A6A6" font-family="sans-serif" font-size="8" text-anchor="end">Best: 28 days</text>
+    <text x="16" y="332" fill="#FF3B30" font-family="sans-serif" font-size="9" letter-spacing="1">SETTINGS</text>
+    <text x="16" y="352" fill="#F5F5F5" font-family="sans-serif" font-size="10">Account</text>
+    <text x="204" y="352" fill="#A6A6A6" font-family="sans-serif" font-size="10" text-anchor="end">&gt;</text>
+    <text x="16" y="382" fill="#F5F5F5" font-family="sans-serif" font-size="10">App preferences</text>
+    <text x="204" y="382" fill="#A6A6A6" font-family="sans-serif" font-size="10" text-anchor="end">&gt;</text>
+    <text x="16" y="412" fill="#F5F5F5" font-family="sans-serif" font-size="10">About TeleLax</text>
+    <text x="204" y="412" fill="#A6A6A6" font-family="sans-serif" font-size="10" text-anchor="end">&gt;</text>
+    <use href="#bottomNav" x="0" y="442"/>
+  </g>
+
+  <text x="20" y="580" fill="#A6A6A6" font-family="sans-serif" font-size="10">AMOLED notes: true black canvas · near-black cards instead of white/elevated surfaces · red accent only on key actions and data · no dynamic light colors</text>
+</svg>
